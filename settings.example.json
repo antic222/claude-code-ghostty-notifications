@@ -1,0 +1,19 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "URL",
+    "ANTHROPIC_AUTH_TOKEN": "TOKEN"
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "printf '\\e]9;Claude Code Task completed\\e\\\\' > /dev/tty"
+          }
+        ]
+      }
+    ]
+  }
+}
