@@ -10,7 +10,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "printf '\\e]9;Claude Code Task completed\\e\\\\' > /dev/tty"
+            "command": "printf '\\e]9;Claude Code Task completed\\e\\\\' > /dev/$(ps -o tty= -p $PPID | tr -d ' ')"
           }
         ]
       }
